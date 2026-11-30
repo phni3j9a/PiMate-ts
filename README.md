@@ -1,5 +1,7 @@
 # PiMate
 
+> **このリポジトリは TS 版（0.1.x）のアーカイブです。** 現在の PiMate は Rust 版で、[phni3j9a/PiMate](https://github.com/phni3j9a/PiMate) で開発しています（npm `@phni3j9a/pimate` 0.2 以降、Android 0.2 以降）。TS 版の最後のリリースは [app-v0.1.23](https://github.com/phni3j9a/PiMate-ts/releases/tag/app-v0.1.23) と npm `@phni3j9a/pimate@0.1.20` です。
+
 [English](README.en.md) | 日本語
 
 PC で動いている [Pi Coding Agent](https://github.com/earendil-works/pi) を、スマホのアプリから使うためのツールです。ターミナル画面を遠隔表示するのではなく、スマホ向けのチャット画面で同じ Pi を操作します。

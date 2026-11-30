@@ -1,5 +1,7 @@
 # PiMate
 
+> **This repository is the archive of the TypeScript version (0.1.x).** PiMate is now developed in Rust at [phni3j9a/PiMate](https://github.com/phni3j9a/PiMate) (npm `@phni3j9a/pimate` 0.2+, Android 0.2+). The last TS releases are [app-v0.1.23](https://github.com/phni3j9a/PiMate-ts/releases/tag/app-v0.1.23) and npm `@phni3j9a/pimate@0.1.20`.
+
 English | [日本語](README.md)
 
 PiMate lets you use the [Pi Coding Agent](https://github.com/earendil-works/pi) running on your PC from a phone app. It does not mirror the terminal; it gives you a chat UI built for phones that controls the same Pi.
